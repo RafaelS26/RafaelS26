@@ -56,34 +56,33 @@ Meu portfólio reúne projetos práticos de ponta a ponta, com dados limpos, con
 ## `> stack`
 
 <div align="center">
-
-### 📊 Dados & BI
+#### Dados & BI
 ![Power BI](https://shields.io)
 ![Looker Studio](https://shields.io)
 ![Tableau](https://shields.io)
 ![Excel](https://shields.io)
-### 🐍 Python & Big Data
+#### Python & Big Data
 ![Python](https://shields.io)
 ![Pandas](https://shields.io)
 ![NumPy](https://shields.io)
 ![Matplotlib](https://shields.io)
 ![Apache Spark](https://shields.io)
-### 🗄️ Bancos de Dados
+#### Bancos de Dados
 ![MySQL](https://shields.io)
 ![SQL Server](https://shields.io)
-### 🌐 Web & Automação
+#### Web & Automação
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
 ![JavaScript](https://shields.io)
 ![Chart.js](https://shields.io)
 ![n8n](https://shields.io)
-### 🛠️ Ferramentas & IA
+#### Ferramentas & IA
 ![Git](https://shields.io)
 ![GitHub](https://shields.io)
 ![VS Code](https://shields.io)
 ![Claude](https://shields.io)
-
 </div>
+
 
 
 ## `> projetos`
