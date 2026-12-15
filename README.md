@@ -53,7 +53,7 @@ Meu portfólio reúne projetos práticos de ponta a ponta, com dados limpos, con
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00FF41&center=true&vCenter=true&width=500&lines=Analista+De+Dados;SQL+%7C+Python+%7C+Power+BI;ETL+Pipelines+%7C+Dashboards;Transformando+dados+em+decis%C3%B5es" />
         
-</div>## `> stack
+</div> stack`> 
 
 <div align="center">
 
