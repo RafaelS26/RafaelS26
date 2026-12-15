@@ -81,13 +81,14 @@ Meu portfólio reúne projetos práticos de ponta a ponta, com dados limpos, con
   </a>
 </td>
 <td align="center" width="380">
-  <h3>🏥 Projeto Hospitalar</h3>
-  <p><sub>Pipeline ETL Python → SQL Server → Power BI, com 318k+ registros e dashboard em DAX.</sub></p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+  <h3>👋 Projeto Pessoal </h3>
+  <p><sub>Este é o meu portfólio pessoal , feito do zero com HTML, CSS e JavaScript </sub></p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <br /><br />
-  <a href="https://github.com/RafaelS26/projeto-hospitalar">
-    <img src="https://img.shields.io/badge/ACESSAR_PROJETO-0D1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0D1117" />
+  <a href="https://github.com/RafaelS26/site-portifolio">
+    <img src="https://rafaels26.github.io/site-portifolio/portfolio_rafael_santana.html" />
   </a>
 </td>
 </tr>
