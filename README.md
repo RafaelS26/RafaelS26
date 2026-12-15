@@ -88,7 +88,7 @@ Meu portfólio reúne projetos práticos de ponta a ponta, com dados limpos, con
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <br /><br />
   <a href="https://github.com/RafaelS26/site-portifolio">
-    <img src="https://rafaels26.github.io/site-portifolio/portfolio_rafael_santana.html" />
+    <img src="https://img.shields.io/badge/ACESSAR_PROJETO-0D1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0D1117" />
   </a>
 </td>
 </tr>
