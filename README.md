@@ -15,19 +15,7 @@
      Retrato ASCII + sobre mim lado a lado
      Troque a largura em width= se quiser maior ou menor
      ============================================================ -->
-<table>
-<tr>
-<td width="230" valign="top">
 
-<!-- FOTO 3D (GIF): suba o arquivo foto-3d.gif na raiz do repositório
-     RafaelS26/RafaelS26 e remova as marcas de comentário abaixo.
-<a href="https://rafaels26.github.io/site-portifolio/">
-  <img src="https://raw.githubusercontent.com/RafaelS26/RafaelS26/main/foto-3d.gif" alt="Foto 3D - clique para ver o portfólio" width="230" />
-</a>
-<br/>
--->
-
-<img src="https://raw.githubusercontent.com/RafaelS26/RafaelS26/main/avi-ascii.svg?v=2" alt="Retrato ASCII" width="230" />
 
 </td>
 <td valign="top">
