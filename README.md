@@ -6,22 +6,7 @@
         ██║  ██║██║  ██║██║     ██║  ██║███████╗███████╗    ███████║██║  ██║██║ ╚████║   ██║   ██║  ██║██║ ╚████║██║  ██║
         ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝  ╚═╝╚══════╝╚══════╝    ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝
 
-```
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00FF41&center=true&vCenter=true&width=500&lines=SEJA+BEM+VINDOS;ANALISTA+DE+DADOS;OpenToWork" />
-</div>
 
-<!-- ============================================================
-     NOVO: retrato ASCII animado + sobre mim lado a lado
-     Troque a largura em width= se quiser maior ou menor
-     ============================================================ -->
-<table>
-<tr>
-<td width="230" valign="top">
-  <img src="https://raw.githubusercontent.com/RafaelS26/RafaelS26/main/avi-ascii.svg?v=2" alt="Retrato ASCII" width="230" />
-</td>
-<td valign="top">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=false&vCenter=true&width=400&height=40&lines=%3E+sobre+mim" alt="Sobre mim" /> 
 
 Ex-pintor industrial que migrou para a tecnologia levando a disciplina e a atenção aos detalhes da indústria para a construção de soluções com dados.
 
