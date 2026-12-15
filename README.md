@@ -53,7 +53,6 @@ Meu portfólio reúne projetos práticos de ponta a ponta, com dados limpos, con
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00FF41&center=true&vCenter=true&width=500&lines=Analista+De+Dados;SQL+%7C+Python+%7C+Power+BI;ETL+Pipelines+%7C+Dashboards;Transformando+dados+em+decis%C3%B5es" />
 </div>
-
 ## `> stack`
 
 <div align="center">
@@ -63,25 +62,21 @@ Meu portfólio reúne projetos práticos de ponta a ponta, com dados limpos, con
 ![Looker Studio](https://shields.io)
 ![Tableau](https://shields.io)
 ![Excel](https://shields.io)
-
 ### 🐍 Python & Big Data
 ![Python](https://shields.io)
 ![Pandas](https://shields.io)
 ![NumPy](https://shields.io)
 ![Matplotlib](https://shields.io)
 ![Apache Spark](https://shields.io)
-
 ### 🗄️ Bancos de Dados
 ![MySQL](https://shields.io)
 ![SQL Server](https://shields.io)
-
 ### 🌐 Web & Automação
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
 ![JavaScript](https://shields.io)
 ![Chart.js](https://shields.io)
 ![n8n](https://shields.io)
-
 ### 🛠️ Ferramentas & IA
 ![Git](https://shields.io)
 ![GitHub](https://shields.io)
