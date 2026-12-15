@@ -56,6 +56,7 @@ Meu portfólio reúne projetos práticos de ponta a ponta, com dados limpos, con
 ## `> stack`
 
 <div align="center">
+        
 #### Dados & BI
 ![Power BI](https://shields.io)
 ![Looker Studio](https://shields.io)
